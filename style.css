@@ -705,3 +705,21 @@ footer {
   font-size: 13px;
   margin-bottom: 23px;
 }
+.veg-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 17px;
+  margin: 18px 0 22px;
+  border: 1px solid rgba(120, 190, 110, 0.45);
+  border-radius: 50px;
+  background: rgba(65, 120, 55, 0.16);
+  color: #b9e6a7;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.veg-icon {
+  font-size: 17px;
+}
